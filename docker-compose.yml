@@ -1,0 +1,29 @@
+version: '3.8'
+services:
+  movies:
+    image: ajesh5056/movies:latest
+    ports:
+      - "101:80"
+    deploy:
+      replicas: 2
+
+  bus:
+    image: ajesh5056/bus:latest
+    ports:
+      - "102:80"
+    deploy:
+      replicas: 2
+
+  bike:
+    image: ajesh5056/bike:latest
+    ports:
+      - "103:80"
+    deploy:
+      replicas: 2
+
+  tv:
+    imaage: ajesh5056/tv:latest
+    ports:
+      - "104:80"
+    deploy:
+      replicas: 2
