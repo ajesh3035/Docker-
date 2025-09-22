@@ -22,7 +22,7 @@ services:
       replicas: 2
 
   tv:
-    imaage: ajesh5056/tv:latest
+    image: ajesh5056/tv:latest
     ports:
       - "104:80"
     deploy:
